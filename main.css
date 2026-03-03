@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1024px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+header, footer {
+    background-color: #192a56;
+    padding: 16px 0;
+    color: #fff;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+header > .container,
+footer > .container {
+    display: flex; /* Adicionado para o justify-content funcionar */
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    background-color: #575fcf;
+    padding: 16px 0;
+    display: none; /* O jQuery vai dar o slideToggle aqui */
+}
+
+nav li {
+    list-style: none;
+    display: inline-block;
+    margin-right: 16px;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+nav li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Ajuste das imagens do Carrossel */
+#carousel-imagens img {
+    width: 100%;
+    object-fit: cover;
+    height: 400px;
+}
+
+.menu-hamburguer {
+    width: 32px;
+    cursor: pointer;
+}
+
+.menu-hamburguer span {
+    height: 2px;
+    width: 100%;
+    background-color: #fff;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.container-flex {
+    display: flex;
+}
+
+section {
+    padding: 48px 0;
+}
+
+section h2 {
+    margin-bottom: 16px;
+}
+
+/* Vitrine de veículos */
+.lista-veiculos {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0;
+}
+
+.lista-veiculos li {
+    list-style: none;
+    width: 30%; /* Ajustado de max-width para width */
+    margin-bottom: 24px;
+}
+
+.lista-veiculos li img {
+    width: 100%;
+}
+
+.item-central {
+    margin: 0 5%;
+}
+
+/* Formulário - Onde estavam os erros principais */
+form {
+    max-width: 500px; /* Aumentei um pouco para caber melhor */
+}
+
+.form-campo {
+    margin-bottom: 16px;
+}
+
+.form-campo label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.form-campo input,
+.form-campo textarea {
+    width: 100%; /* Corrigido de 100px para 100% */
+    display: block;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-campo textarea {
+    resize: none;
+    height: 120px;
+}
+
+/* Estilo para as mensagens de erro do jQuery Validate */
+label.error {
+    color: #e74c3c;
+    font-size: 14px;
+    margin-top: 4px;
+    font-style: italic;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    background-color: #119759;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0e7a48;
+}
+
+form button {
+    max-width: 180px;
+}
+
+footer li {
+    list-style: none;
+    margin-left: 16px;
+}
+
+footer li img {
+    height: 32px;
+}
